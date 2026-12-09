@@ -72,7 +72,7 @@ Three sentences were drafted before this one was chosen:
 ```sh
 python3 main.py
 cat /output/entry.txt
-python3 -c "t=open('/output/entry.txt', encoding='utf-8').read(); print(len(t), 'chars;', len(t.split()), 'words;', t.count('.'), 'full stop')"
+python3 -c "t=open('/output/entry.txt', encoding='utf-8').read(); print(len(t), 'chars;', len(t.split()), 'words')"
 ```
 
 Expected output: the sentence above, exactly 109 characters and 20
